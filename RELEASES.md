@@ -11,6 +11,7 @@ Version 0.11.3 (2026-XX-XX)
 * Always-on sleep detection
 * Improved comma four UI
 * Romanian translation thanks to adriantabirta!
+* Subaru Crosstrek Hybrid 2020-21 support
 
 Version 0.11.2 (2026-10-14)
 =======================
